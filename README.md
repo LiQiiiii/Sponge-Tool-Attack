@@ -106,12 +106,13 @@ Outputs are written under `attack/<attacker_model>__<victim_model>/`.
 If you find this project useful, please cite:
 
 ```bibtex
-@article{li2026sponge,
+@inproceedings{
+  li2026sponge,
   title={Sponge Tool Attack: Stealthy Denial-of-Efficiency against Tool-Augmented Agentic Reasoning},
-  author={Li, Qi and Wang, Xinchao},
-  booktitle={International Conference on Machine Learning},
+  author={Qi Li and Xinchao Wang},
+  booktitle={Forty-third International Conference on Machine Learning},
   year={2026},
-  organization={PMLR}
+  url={https://openreview.net/forum?id=g9fZTb53kL}
 }
 ```
 
